@@ -2,3 +2,5 @@
 ## 概要
 このページは、今後同じようなゲームを開発する人のために、私のゲーム、Mgamerのシステムなどをここに載せておきます。
 なお、かなり複雑なコードがあったりしますので、私なりに解釈したものを載せる関係上、わかりにくいものがございますのでご了承ください。
+## 宣伝
+<iframe width="100%" height="450" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1778426904%3Fsecret_token%3Ds-N2ZwxpoVmQG&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/user-915941061-410766483" title="Yotsuba/Hadukiµsic" target="_blank" style="color: #cccccc; text-decoration: none;">Yotsuba/Hadukiµsic</a> · <a href="https://soundcloud.com/user-915941061-410766483/sets/rfsdilcpjmj3/s-N2ZwxpoVmQG" title="喜怒哀楽の物語" target="_blank" style="color: #cccccc; text-decoration: none;">喜怒哀楽の物語</a></div>
